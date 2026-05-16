@@ -1,5 +1,7 @@
 package com.amigoscode._1_beginners._1_thebasics;
 
+import java.security.spec.RSAOtherPrimeInfo;
+
 /**
  * Exercise: Conditional Statements
  *
@@ -11,13 +13,17 @@ public class ConditionalStatements {
     public static void main(String[] args) {
 
         // TODO: 1 - Write an if statement that prints "Positive" if a number is greater than 0
-        // Declare an int variable called number and assign it a positive value.
-
-        int number = 7;
+        // Declare an int variable called number and assign it a positive value
+        int number = 10;
+        if(number >= 0){
+            System.out.println("The number is Positive");
+        }
 
         // TODO: 2 - Add an else clause to the above that prints "Not positive"
         // Change the value of number to a negative value or 0 to test both branches.
-
+        else{
+            System.out.println("The number is Not positive");
+        }
 
         // TODO: 3 - Write an if/else if/else chain for grade classification
         // Declare an int variable called score and assign it a value (0-100).
@@ -25,8 +31,20 @@ public class ConditionalStatements {
         // Else if score >= 80, print "Grade: B"
         // Else if score >= 70, print "Grade: C"
         // Else print "Grade: F"
-
-        int score = 85;
+        int score = 90;
+        System.out.println("------- Conditionals with If/Else ------");
+        if(score >= 90){
+            System.out.println("Grade: A");
+        }
+        else if(score >=80){
+            System.out.println("Grade: B");
+        }
+        else if(score >= 70){
+            System.out.println("Grade: C");
+        }
+        else{
+            System.out.println("Grade: F");
+        }
 
 
         // TODO: 4 - Write a switch statement for day of the week
@@ -35,7 +53,33 @@ public class ConditionalStatements {
         //   1 -> "Monday", 2 -> "Tuesday", ... 7 -> "Sunday"
         // Include a default case for invalid values.
 
-        int day = 3;
+        System.out.println("------- Conditionals with Switch/Case --------");
+        int day = 7;
+        switch(day){
+            case 1:
+                System.out.println("The day is Monday");
+                break;
+            case 2:
+                System.out.println("The day is Tuesday");
+                break;
+            case 3:
+                System.out.println("The day is Wednesday");
+                break;
+            case 4:
+                System.out.println("The day is Thursday");
+                break;
+            case 5:
+                System.out.println("The day is Friday");
+                break;
+            case 6:
+                System.out.println("The day is Saturday");
+                break;
+            case 7:
+                System.out.println("The day is Sunday");
+                break;
+            default:
+                System.out.println("invalid value, input a value from 1 to 7");
+        }
 
 
         // TODO: 5 - Use a switch statement with a String
