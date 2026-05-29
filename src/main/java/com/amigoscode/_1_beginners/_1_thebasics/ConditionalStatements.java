@@ -87,8 +87,48 @@ public class ConditionalStatements {
         // Use a switch statement to print the number of days in that month.
         // Handle at least 3-4 months plus a default case.
 
-        String month = "February";
-
+        String month = "Alada";
+        switch(month) {
+            case "January":
+                System.out.println("The month of " + month + " has 31 days");
+                break;
+            case "February":
+                System.out.println("The month of " + month + " has 28 days or 29 days in a leap year");
+                break;
+            case "March":
+                System.out.println("The month of " + month + " has 31 days");
+                break;
+            case "April":
+                System.out.println("The month of " + month + " has 30 days");
+                break;
+            case "May":
+                System.out.println("The month of " + month + " has 31 days");
+                break;
+            case "June":
+                System.out.println("The month of " + month + " has 30 days");
+                break;
+            case "July":
+                System.out.println("The month of " + month + " has 31 days");
+                break;
+            case "August":
+                System.out.println("The month of " + month + " has 31 days");
+                break;
+            case "September":
+                System.out.println("The month of " + month + " has 30 days");
+                break;
+            case "October":
+                System.out.println("The month of " + month + " has 31 days");
+                break;
+            case "November":
+                System.out.println("The month of " + month + " has 30 days");
+                break;
+            case "December":
+                System.out.println("The month of " + month + " has 31 days");
+                break;
+            default:
+                System.out.println(month + " is not a month of the year according to the Gregorian Calendar");
+                break;
+        }
 
         // TODO: 6 - Use a switch expression (Java 14+) to return a value
         // Using the 'day' variable from above, assign the day name to a String
